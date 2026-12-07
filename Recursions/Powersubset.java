@@ -19,7 +19,7 @@ public class Powersubset {
 
     public static void main(String[] args) {
         Powersubset result = new Powersubset();
-        int[] nums = { 1, 2, 3 }; // Example input
+        int[] nums = { 1, 2, 3 };
         List<List<Integer>> subsets = result.subset(nums);
         System.out.println(subsets);
     }

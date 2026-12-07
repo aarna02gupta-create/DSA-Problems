@@ -32,8 +32,8 @@ public class GeneratingParenthesis {
             }
             return;
         }
-        // appends '(', explores all completions from that state,
-        // then deletes the last character so cur returns to its pre-call state.
+        // appends'(', explores all completions from that state,then deletes the last
+        // character so cur returns to its pre-call state.
 
         cur.append('('); // try ( in next box
         gen(cur, n, res);
@@ -47,7 +47,7 @@ public class GeneratingParenthesis {
     // for generating all valid combinations
     public List<String> generateParenthesis(int n) {
         // Creates an empty ArrayList named res to hold the finished, valid strings
-        // Because res is a list object(a reference), passing it into gen lets gen add
+        // Because res is a list object(a reference), passing it into gen ,lets gen add
         // valid strings directly into this same list
         List<String> res = new ArrayList<>();
         gen(new StringBuilder(), n, res); // Build every string, passing the list along
