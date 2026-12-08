@@ -46,10 +46,11 @@ public class GeneratingParenthesis {
 
     // for generating all valid combinations
     public List<String> generateParenthesis(int n) {
-        // Creates an empty ArrayList named res to hold the finished, valid strings
+
         // Because res is a list object(a reference), passing it into gen ,lets gen add
         // valid strings directly into this same list
-        List<String> res = new ArrayList<>();
+        List<String> res = new ArrayList<>(); // Creates an empty ArrayList named res to hold the finished, valid
+                                              // strings
         gen(new StringBuilder(), n, res); // Build every string, passing the list along
         return res;
     }
