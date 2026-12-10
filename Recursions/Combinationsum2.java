@@ -35,9 +35,8 @@ public class Combinationsum2 {
             }
             path.add(candidates[i]); // Choose one value.
             backtrack(candidates, target, i + 1, sum + candidates[i], path, result); // explore further with the updated
-                                                                                     // sum
-                                                                                     // and path, allowing the same
-                                                                                     // candidate to be reused
+                                                                                     // sum and path, moving to the next
+                                                                                     // candidate to avoid reuse
             path.remove(path.size() - 1); // Backtrack: undo the last choice.
         }
     }
