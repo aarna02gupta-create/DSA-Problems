@@ -9,9 +9,9 @@ public class SingleNumber2 {
                 if ((nums[j] & (1 << i)) != 0) { // is bit i of nums[j] is 1 then increase count
                     count++;
                 }
-                if (count % 3 == 1) { // if count is not divisible by 3 then set the ith bit of result
-                    result |= (1 << i); // set the ith bit of result
-                }
+            }
+            if (count % 3 == 1) { // if count is not divisible by 3 then set the ith bit of result
+                result |= (1 << i); // set the ith bit of result
             }
         }
         return result;
