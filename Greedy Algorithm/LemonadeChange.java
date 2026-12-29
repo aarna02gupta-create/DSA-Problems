@@ -3,7 +3,7 @@ public class LemonadeChange {
         int five = 0;
         int ten = 0;
 
-        for (int bill : bills) {
+        for (int bill : bills) {  //"for each bill in bills", The : means "in"
             if (bill == 5) {
                 five++;
             } else if (bill == 10) {
